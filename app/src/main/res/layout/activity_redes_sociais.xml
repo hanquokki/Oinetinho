@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAFAFA"
+    tools:context=".RedesSociaisActivity">
+
+    <!-- Banner -->
+    <ImageView
+        android:id="@+id/bannerRedesSociais"
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitCenter"
+        android:src="@drawable/bannerredessociais"
+        android:contentDescription="@null"
+        android:layout_marginBottom="1dp" />
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:id="@+id/containerTopicos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:animateLayoutChanges="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:layout_marginHorizontal="4dp"
+                android:background="@drawable/card_background"
+                android:clipToOutline="true"
+                android:backgroundTint="#FFFFFF">
+
+                <TextView
+                    android:id="@+id/tituloTopico1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="1. Noções de internet"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="A internet é como uma “via invisível” que conecta você a pessoas, informações e entretenimento, tudo isso através do celular ou computador.\n\n
+
+Um navegador (por exemplo, Google Chrome) é o aplicativo que abre sites, páginas da internet. Um site tem um endereço (“www.algumacoisa.com.br”) chamado URL. Se o endereço começar por “https://” e você ver um ícone de cadeado na barra do navegador, significa que a conexão é mais segura.\n\n
+
+Para pesquisar algo, abra o navegador ou aplicativo de busca, digite a palavra ou frase que deseja, e selecione o resultado que parece confiável. Por exemplo: “Hortaliças no Brasil”, “Minha cidade”.\n\n
+
+Quando estiver em um Wi-Fi público (praça, shopping), lembre-se de que menos segurança existe do que em sua casa. Evite acessar senhas ou contas bancárias nesses ambientes.\n\n
+
+Isso ajuda você a navegar com mais compreensão e segurança, aproveitando o que a internet tem de bom."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="2. Redes sociais populares"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="As redes sociais são aplicativos que permitem conversar, ver fotos, vídeos e compartilhar momentos com familiares e amigos.\n\n
+
+• WhatsApp / Telegram: Enviar mensagem de texto, de voz, foto ou vídeo; criar grupos com amigos ou família; definir um perfil (nome + foto); silenciar notificações se estiver descansando; bloquear contato indesejado.\n\n
+
+• Facebook / Instagram: Criar perfil, seguir ou adicionar pessoas, curtir, comentar ou postar fotos; usar os stories (que duram 24h); entender quem pode ver o que você posta (privacidade).\n\n
+
+• YouTube: Assistir vídeos, buscar por temas de seu interesse, assinar canais, ativar legendas, ajustar velocidade de reprodução, salvar vídeos para ver depois ou usar offline se disponível.\n\n
+
+Essas plataformas ajudam a manter contato com pessoas queridas, aprender, se divertir, e você pode usar no seu ritmo, sem pressão."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="3. Mídia social e privacidade"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Estar nas redes sociais é ótimo, mas precisamos cuidar da privacidade para que você controle o que mostra e quem vê.\n\n
+
+• Verifique em “Configurações” quem pode ver seu perfil ou suas publicações: todos, apenas amigos ou apenas você (recomenda-se “apenas amigos”).\n\n
+
+• Ative ou desative a localização nas postagens: se não quiser que saibam onde você está, mantenha desligada.\n\n
+
+• Evite divulgar dados pessoais demais: número de telefone, endereço, documentos, fotos comprometedoras.\n\n
+
+• Evite que aplicativos coletem seus dados sem você perceber. Revise as permissões (em “Configurações” → “Aplicativos” → “Permissões”).\n\n
+
+Dessa forma, você aproveita as redes sem se expor além do que necessário."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:layout_marginHorizontal="4dp"
+                android:background="@drawable/card_background"
+                android:clipToOutline="true"
+                android:backgroundTint="#FFFFFF">
+
+                <TextView
+                    android:id="@+id/tituloTopico4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="4. Navegação segura"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Navegar com segurança evita surpresas indesejadas.\n\n
+
+• Links suspeitos: Se você receber um link por mensagem ou e-mail, verifique quem enviou. Se for de desconhecidos ou oferecer “prêmio imediato”, cuidado. Jamais clique em links que você não solicitou, por mais que o remetente pareça confiável.\n\n
+
+• Site seguro: Veja se aparece o cadeado na barra de endereço e se o domínio está correto (ex: “.gov.br”, “.edu.br”, ou “.com.br” bem escrito). Erros de ortografia ou muitos anúncios são sinais de alerta.\n\n
+
+• Pop-ups e anúncios invasivos: Se aparecer algo pedindo “clique aqui para ganhar”, “atualize seu navegador agora”, feche imediatamente.\n\n
+
+Navegando com cautela, você aproveita a internet de forma mais tranquila e protegida."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:layout_marginHorizontal="4dp"
+                android:background="@drawable/card_background"
+                android:clipToOutline="true"
+                android:backgroundTint="#FFFFFF">
+
+                <TextView
+                    android:id="@+id/tituloTopico5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="5. Boas práticas de uso"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Para que o uso da internet e das redes sociais seja prazeroso e equilibrado, aqui vão algumas boas práticas:\n\n
+
+• Gerencie as notificações: no horário de descanso, ative “Não Perturbe” ou silencie aplicativos que não são prioridade.\n\n
+
+• Não se sinta pressionado a responder tudo imediatamente. Tire seu tempo.\n\n
+
+• Evite se envolver em discussões em redes sociais ou sites, as pessoas podem ser críticas e violentas. Para evitar que a sua experiência online seja afetada, ignore os comentários negativos.\n\n
+
+• Lembre-se: nem tudo na internet é verdade. Mantenha senso crítico.\n\n
+
+• Peça ajuda se surgir dúvida. Pode ser um familiar, amigo ou voluntário que mostre com calma. A confiança no uso cresce com o suporte."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:layout_marginHorizontal="4dp"
+                android:background="@drawable/card_background"
+                android:clipToOutline="true"
+                android:backgroundTint="#FFFFFF">
+
+                <TextView
+                    android:id="@+id/tituloTopico6"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="6. Cadastro e recuperação de senhas"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico6"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Criar contas e manter suas senhas seguras é essencial para usar a internet com tranquilidade. A senha é a “chave da sua casa digital”, então vale protegê-la bem.\n\n
+
+• Criando uma conta\n
+Em muitos serviços — como WhatsApp, Facebook, Gmail ou aplicativos de banco — é necessário criar um cadastro. \n\nEm geral, pedem:\n
+
+Nome completo\n
+
+E-mail ou número de telefone\n
+
+Uma senha\n\n
+
+Ao criar sua senha, siga estas dicas simples:\n\n
+
+1. Use uma combinação de letras e números.\n\n
+
+2. Evite coisas óbvias, como 123456, datas importantes ou seu nome.\n\n
+
+3. Não compartilhe a senha com ninguém, a não ser alguém de confiança absoluta (como um familiar que te ajuda com o celular).\n\n
+
+• Guardando suas senhas\n
+Você pode anotar suas senhas em um caderno guardado em local seguro ou usar o recurso “Gerenciador de Senhas” do próprio celular. Isso evita esquecer e mantém tudo organizado.\n\n
+
+• Recuperando uma senha esquecida\n
+Caso esqueça a senha (algo muito comum), quase todos os aplicativos oferecem a opção “Esqueci minha senha”.\n\nO processo geralmente funciona assim:\n\n
+
+1. Toque em “Esqueci minha senha”.\n
+
+2. O aplicativo enviará um código por mensagem de texto ou link para o seu e-mail.\n
+
+3. Abra a mensagem, digite o código ou toque no link.\n
+
+4. Crie uma senha nova e confirme.\n\n
+
+ATENÇÃO: Nunca passe esses códigos recebidos para outras pessoas — golpistas usam esse truque com frequência.\n\n
+
+• Códigos de verificação (dupla segurança)\n
+Alguns serviços pedem um código extra na hora de entrar, chamado “verificação em duas etapas”. Isso aumenta sua proteção. Sempre que possível, mantenha esse recurso ativado. Se receber um código que você não pediu, ignore e fique alerta: alguém pode estar tentando acessar sua conta.\n\n
+
+Com esses cuidados, você cria e recupera suas senhas com segurança, mantém suas contas protegidas e usa a internet com mais confiança."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <!-- Botão Voltar -->
+            <Button
+                android:id="@+id/btnVoltarInicio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Voltar para Início"
+                android:textSize="18sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#005A9C"
+                android:layout_marginTop="16dp"
+                android:paddingHorizontal="24dp"
+                android:paddingVertical="8dp"
+                android:layout_gravity="center" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

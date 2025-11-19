@@ -1,0 +1,872 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAFAFA"
+    tools:context=".GlossarioActivity">
+
+    <!-- Banner -->
+    <ImageView
+        android:id="@+id/bannerGlossario"
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitCenter"
+        android:src="@drawable/bannerglossario"
+        android:contentDescription="@null"
+        android:layout_marginBottom="1dp" />
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:id="@+id/containerTopicos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:animateLayoutChanges="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:layout_marginHorizontal="4dp"
+                android:background="@drawable/card_background"
+                android:clipToOutline="true"
+                android:backgroundTint="#FFFFFF">
+
+                <TextView
+                    android:id="@+id/tituloTopico1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="A"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Aplicativo (App)\n
+Programa instalado no celular para executar alguma função (WhatsApp, YouTube, Banco, etc.).\n\n
+
+• Atualizar\n
+Baixar a versão mais recente de um aplicativo para deixá-lo mais seguro e com erros corrigidos.\n\n
+
+• Áudio\n
+Mensagem de voz enviada por aplicativos como WhatsApp."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="B"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Backup\n
+Cópia de segurança dos seus dados (fotos, contatos, mensagens) caso perca o celular.\n\n
+
+• Banner / Pop-up\n
+Anúncio que aparece na tela durante o uso de aplicativos ou sites.\n\n
+
+• Bloquear contato\n
+Impedir que alguém te envie mensagem ou veja seu perfil.\n\n
+
+• Boato\n
+Informação falsa espalhada pela internet."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="C"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Cadeado (no navegador)\n
+Ícone que indica que o site é mais seguro (https).\n\n
+
+• Captcha\n
+Teste que verifica se você é uma pessoa real, pedindo para marcar imagens ou digitar letras.\n\n
+
+• Chat\n
+Conversa por texto.\n\n
+
+• Clique / Clicar\n
+Tocar na tela com o dedo.\n\n
+
+
+• Conta (digital)\n
+Cadastro feito em um serviço (Facebook, Gmail, aplicativo do banco etc.)."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="D"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Dados móveis\n
+Internet fornecida pela operadora de celular (não é Wi-Fi).\n\n
+
+• Deepfake\n
+Vídeo falso criado por computador para imitar alguém.\n\n
+
+• Download\n
+Salvar um arquivo (foto, vídeo, documento) para o celular.\n\n
+
+• Drive / Nuvem\n
+Local na internet onde seus arquivos (fotos, vídeos, etc) ficam guardados."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="E"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• E-mail\n
+Endereço digital usado para enviar mensagens formais e criar contas em aplicativos.\n\n
+
+• Emoji\n
+Desenhos usados em mensagens (😊❤️😂).\n\n
+
+• Encaminhar\n
+Enviar para outra pessoa uma mensagem que você recebeu."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico6"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="F"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico6"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Fake News\n
+Notícia falsa criada para enganar ou assustar pessoas.\n\n
+
+• Feed\n
+Página principal de redes sociais onde aparecem postagens de outras pessoas.\n\n
+
+• Formulário\n
+Página com perguntas para preencher com seus dados."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico7"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="G"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico7"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Golpe digital\n
+Tentativa de enganar alguém pela internet para roubar dinheiro ou dados.\n\n
+
+• GPS\n
+Sistema que funciona como um mapa virtual, serve para mostrar a localização dos lugares em tempo real."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico8"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="H"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico8"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Home page
+Página principal (ou inicial) de um site ou um aplicativo."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico9"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="I"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico9"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• IA (Inteligência Artificial)\n
+Tecnologia que cria textos, imagens, vídeos e pode imitar pessoas. Às vezes usada em golpes.\n\n
+
+• Influencer\n
+Pessoa famosa na internet, que influencia opiniões ou compras."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico10"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="J"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico10"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Janela\n
+Assim que não chamadas as ''telinhas'' que abrimos no computador ou celular onde se interage com os programas e sites."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico11"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="L"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico11"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Link\n
+É o ''endereço'' que leva para um site. É como uma ''frase'' longa que fica no topo da página e composta por letra, números e símbolos. Geralmente termina com ''.com'' ou ''.com.br''\n\n
+
+• Login\n
+Ação de ''entrar'' em uma conta usando e-mail/senha.\n\n
+
+• Lixeira\n
+Local onde ficam temporariamente os arquivos apagados.
+"
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico12"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="M"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico12"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Mensagem automática / Bot\n
+Resposta automáticas programadas para serem feitas por programas, não por pessoas reais.\n\n
+
+• Malware / Vírus\n
+Programa criado para danificar ou invadir celulares.\n\n
+
+• Modo avião\n
+Modo que geralmente é ativado durante viagens de avião. Desliga internet, chamadas e mensagens temporariamente."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico13"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="N"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico13"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Navegador\n
+Programa que abre sites, usado para navegar diretamente na internet (Chrome, Firefox, Safari).\n\n
+
+• Notificação\n
+Aviso que aparece na tela sobre mensagens, e-mails ou atualizações.
+"
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico14"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="O"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico14"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Offline\n
+Quando o celular está sem internet.\n\n
+
+• Online\n
+Quando o celular está conectado à internet."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico15"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="P"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico15"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Perfil\n
+É a sua página pessoal, que mostra suas informações em redes sociais (foto, nome, publicações).\n\n
+
+• Phishing\n
+Golpe em que alguém finge ser uma empresa ou banco para roubar senhas e informações.\n\n
+
+• Plano de dados\n
+Quantidade de internet que você contratou da sua operadora.\n\n
+
+• Postagem / Post\n
+Publicação em redes sociais."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico16"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Q"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico16"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• QR Code\n
+Quadrado com desenhos que, ao ser fotografado pela câmera, abre um link ou faz um pagamento. É similar a um código que barras, que pode ser lido e convertido em alguma informação."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico17"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="R"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico17"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Rede social\n
+Aplicativo para se comunicar e compartilhar conteúdo (Facebook, Instagram).\n\n
+
+• Reels / Shorts\n
+Vídeos curtos de Instagram ou YouTube.\n\n
+
+• Reiniciar\n
+Desligar e ligar o celular."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico18"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="S"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico18"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Senha\n
+Código secreto para acessar contas. Nunca deve ser compartilhada.\n\n
+
+• Spam\n
+Mensagens indesejadas ou perigosas recebidas por e-mail ou WhatsApp.\n\n
+
+• Story\n
+Publicação que desaparece após 24 horas (Instagram/Facebook)."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico19"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="T"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico19"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Token\n
+Código temporário usado por bancos para confirmar operações.\n\n
+
+• Trending / Viral\n
+Assunto ou conteúdo muito compartilhado no momento."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico20"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="U"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico20"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Upload\n
+Enviar algo para a internet (ex.: adicionar um vídeo no YouTube, uma foto no Facebook).\n\n
+
+• Usuário\n
+Pessoa que usa o serviço ou aplicativo."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico21"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="V"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico21"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Verificação em duas etapas (Ou dois fatores)\n
+Camada extra de proteção que pede um segundo código além da senha.\n\n
+
+• Vídeo chamada\n
+Ligação por vídeo em que as pessoas se veem em tempo real."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico22"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="W"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico22"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Wi-Fi\n
+Internet sem fio usada em casas, praças, shoppings e outros lugares."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico23"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Z"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico23"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Zoom\n
+É um movimento de ''pinça'' que se faz com os dedos, para aumentar/diminuir o tamanho de algum objeto na tela, ou para aproximar/distanciar elementos. Pode ser usado em fotos, vídeos, textos etc."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <!-- Botão Voltar -->
+            <Button
+                android:id="@+id/btnVoltarInicio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Voltar para Início"
+                android:textSize="18sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#005A9C"
+                android:layout_marginTop="16dp"
+                android:paddingHorizontal="24dp"
+                android:paddingVertical="8dp"
+                android:layout_gravity="center" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

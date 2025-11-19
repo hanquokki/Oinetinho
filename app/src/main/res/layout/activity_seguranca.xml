@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAFAFA"
+    tools:context=".SegurancaActivity">
+
+    <!-- Banner -->
+    <ImageView
+        android:id="@+id/bannerSeguranca"
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitCenter"
+        android:src="@drawable/bannerseguranca"
+        android:contentDescription="@null"
+        android:layout_marginBottom="1dp" />
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:id="@+id/containerTopicos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:animateLayoutChanges="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:layout_marginHorizontal="4dp"
+                android:background="@drawable/card_background"
+                android:clipToOutline="true"
+                android:backgroundTint="#FFFFFF">
+
+                <TextView
+                    android:id="@+id/tituloTopico1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="1. Como se proteger de golpes no dia a dia"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Desconfie de mensagens urgentes\n
+Golpistas sempre inventam pressa: “clique agora”, “preciso de ajuda urgente”, “confirme sua conta”.\n
+Quando houver pressa, pare e desconfie.\n\n
+
+• Nunca compartilhe códigos recebidos por SMS\n
+Se você receber um código e alguém pedir ele, é golpe.\n
+Esse código serve para entrar em suas contas.\n\n
+
+• Não clique em links inesperados\n
+Se aparecer um link estranho no WhatsApp, SMS ou e-mail, não abra.\n
+Links maliciosos tentam roubar dados.\n\n
+
+• Evite redes Wi-Fi públicas para coisas importantes\n
+Em Wi-Fi de shopping, praça ou restaurante, não acesse banco, não faça compras e não digite senhas importantes.\n\n
+
+• Atualize o celular\n
+Atualizações corrigem falhas de segurança. Se aparecer aviso de atualização, permita."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="2. Golpes mais comuns"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="1) Golpe do WhatsApp / “número clonado”\n\n
+
+O golpista envia mensagens fingindo ser um familiar pedindo dinheiro.\n\n
+
+Como se proteger:\n
+
+Desconfie sempre que alguém pedir dinheiro.\n
+
+Ligue ou faça uma chamada de vídeo para confirmar.\n\n
+
+2) Golpe do “código de verificação”\n\n
+
+Alguém liga dizendo ser funcionário do banco/empresa e pede um código enviado por SMS.\n
+É golpe.\n\n
+
+Como se proteger:\n
+
+Nunca passe códigos.\n
+
+Bancos e empresas não pedem códigos em ligações.\n\n
+
+3) Golpe do falso suporte técnico\n\n
+
+A pessoa se passa por técnico e diz que seu celular tem vírus, pedindo acesso remoto.\n\n
+
+Como se proteger:\n
+
+Desligue e não baixe nada.\n
+
+Suporte oficial não liga oferecendo ajuda sem você pedir.\n\n
+
+4) Golpe do PIX / Falsa cobrança\n\n
+
+Links para “corrigir um PIX”, “comprovante errado” ou “ganhar bônus”.\n\n
+
+Como se proteger:\n
+
+Acesse o banco somente pelo aplicativo oficial.\n
+
+Não clique em links que falam de dinheiro.\n\n
+
+5) Golpes de compras falsas\n\n
+
+Lojas muito baratas demais ou anúncios milagrosos.\n\n
+
+Como se proteger:\n
+
+Verifique se o site é conhecido.\n
+
+Sites com erros de escrita ou muitas propagandas são suspeitos.\n
+
+Desconfie de ofertas boas demais."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="3. Como identificar um golpe"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• A pessoa fala com muita pressa.\n\n
+
+• A mensagem desperta medo ou urgência.\n\n
+
+• O pedido envolve dinheiro, código, senha ou dados pessoais.\n\n
+
+• O link tem nome estranho, letras trocadas ou muitos números.\n\n
+
+• A conversa parece automática ou “fria”, como se não fosse o familiar real.\n\n
+
+Quando algo parecer estranho, pare, respire, revise. Se ainda tiver dúvida, peça ajuda a alguém de confiança."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:layout_marginHorizontal="4dp"
+                android:background="@drawable/card_background"
+                android:clipToOutline="true"
+                android:backgroundTint="#FFFFFF">
+
+                <TextView
+                    android:id="@+id/tituloTopico4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="4. O que fazer se cair em um golpe"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Não tenha vergonha. Acontece com qualquer pessoa.\n\n
+
+• Troque suas senhas imediatamente.\n\n
+
+• Bloqueie o cartão ou conta no banco (pelo app ou telefone oficial).\n\n
+
+• Ligue para o banco usando o número do cartão, não o número enviado pelo golpista.\n\n
+
+• Registre um boletim de ocorrência, mesmo online.\n\n
+
+• Avise familiares para que fiquem atentos.\n\n
+
+• Bloqueie e denuncie o número no WhatsApp.\n\n
+
+Quanto mais rápido agir, maior a chance de reduzir prejuízos."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:layout_marginHorizontal="4dp"
+                android:background="@drawable/card_background"
+                android:clipToOutline="true"
+                android:backgroundTint="#FFFFFF">
+
+                <TextView
+                    android:id="@+id/tituloTopico5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="5. Fake News e como se proteger de informações falsas"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Fake news são informações mentirosas feitas para enganar, assustar ou manipular./n/n
+
+Como identificar uma fake news:\n\n
+
+• Tom alarmista ou exagerado\n
+“URGENTE!”, “compartilhe agora!”, “isso é um absurdo!”\n
+Mensagens assim costumam ser falsas.\n\n
+
+• Erros de português\n
+Golpistas raramente escrevem bem.\n\n
+
+• Falta de fonte confiável\n
+Se não disser de onde veio (jornal, site oficial, TV conhecida), desconfie.\n\n
+
+• Não aparece na TV ou em sites grandes\n
+Se a notícia fosse verdadeira, já estaria em vários lugares.\n\n
+
+• Pediu para compartilhar rápido?\n
+É quase sempre falso.\n\n
+
+Como agir diante de uma notícia suspeita:\n\n
+
+Leia com calma.\n
+
+Procure no Google o título da notícia ou assunto.\n
+
+Veja se aparece em jornais verdadeiros (G1, UOL, jornais locais, etc.).\n
+
+Não compartilhe nada antes de confirmar.\n\n
+
+Se parecer muito estranho, é porque provavelmente é."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:layout_marginHorizontal="4dp"
+                android:background="@drawable/card_background"
+                android:clipToOutline="true"
+                android:backgroundTint="#FFFFFF">
+
+                <TextView
+                    android:id="@+id/tituloTopico6"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="6. Conteúdos criados por Inteligência Artificial (IA)"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico6"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Hoje existem programas que criam textos, fotos, vídeos e áudios muito parecidos com os reais.\n\n
+Isso facilita golpes e fake news mais elaboradas.\n\n
+
+Como identificar conteúdo gerado por IA:\n\n
+
+• Fotos com detalhes estranhos\n
+Dedos tortos, mãos extras, objetos deformados.\n\n
+
+• Pessoas falando com boca fora de sincronia\n
+Vídeos falsos com IA muitas vezes mostram a boca mexendo de forma “artificial”.\n\n
+
+• Voz muito robótica ou frases repetidas\n\n
+
+• História exagerada demais para ser real\n\n
+
+• Mensagem que mistura elogio + pedido de ação\n
+Ex.: “Você é muito especial. Clique no link…”.\n\n
+
+A regra é: se algo parece muito perfeito, muito milagroso ou muito chocante, desconfie e confirme."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:layout_marginHorizontal="4dp"
+                android:background="@drawable/card_background"
+                android:clipToOutline="true"
+                android:backgroundTint="#FFFFFF">
+
+                <TextView
+                    android:id="@+id/tituloTopico7"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="7. Como se proteger no dia a dia"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico7"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Use senhas fortes e não repita a mesma senha em tudo.\n\n
+
+• Ative a verificação em duas etapas nos aplicativos importantes.\n\n
+
+• Não publique endereço, documentos ou fotos sensíveis.\n\n
+
+• Antes de acreditar em algo, verifique.\n\n
+
+• Em caso de dúvida, peça ajuda a alguém de confiança.\n\n
+
+• Nunca se sinta pressionado a tomar decisões rápidas.\n\n
+
+• Segurança digital é prática: quanto mais você repete os cuidados, mais natural fica."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <!-- Botão Voltar -->
+            <Button
+                android:id="@+id/btnVoltarInicio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Voltar para Início"
+                android:textSize="18sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#005A9C"
+                android:layout_marginTop="16dp"
+                android:paddingHorizontal="24dp"
+                android:paddingVertical="8dp"
+                android:layout_gravity="center" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

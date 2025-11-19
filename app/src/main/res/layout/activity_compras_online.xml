@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAFAFA"
+    tools:context=".ComprasOnlineActivity">
+
+    <!-- Banner -->
+
+    <ImageView
+        android:id="@+id/bannerComprasOnline"
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitCenter"
+        android:src="@drawable/bannercomprasonline"
+        android:contentDescription="@null"
+        android:layout_marginBottom="1dp" />
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:id="@+id/containerTopicos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:animateLayoutChanges="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:layout_marginHorizontal="4dp"
+                android:background="@drawable/card_background"
+                android:clipToOutline="true"
+                android:backgroundTint="#FFFFFF">
+
+                <TextView
+                    android:id="@+id/tituloTopico1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="1. Introdução a compras online"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Comprar online é como ir a uma loja sem sair de casa. Você usa o celular ou computador para ver e escolher os produtos, e eles são entregues na sua porta. É uma forma moderna e que pode ser muito segura e cômoda de comprar quase tudo!\n\n
+• Uma loja virtual ou marketplace é um site/aplicativo onde várias pessoas ou empresas vendem produtos. Verifique se há selo de “loja segura”, avaliações de outras pessoas, políticas de devolução ou troca e o “Quem somos”.\n\n
+• Se o site for seguro, você verá um cadeado na parte de cima da tela do celular, ao lado do endereço. Nunca digite seus dados bancários ou endereço em sites que não mostrem este cadeado.\n\n
+• Antes de colocar qualquer item no carrinho, olhe bem o nome da loja. Se a oferta parecer muito milagrosa, desconfie. Lojas verdadeiras têm um site bem feito, muitas opções de contato e geralmente são marcas que você já ouviu falar."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="2. O passo a passo"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="1° Escolha a loja:\n
+Use sites ou aplicativos confiáveis e conhecidos.\n\n
+2° Procure o Produto:\n
+Clique na barra de pesquisa ou na lupa 🔍, e digite o nome do produto que você deseja.\n\n
+3° Adicione ao carrinho:\n
+Clique em 'Comprar' ou 'Adicionar ao carrinho'.\n\n
+4° Finalize a compra:\n
+Procure o ícone de um carrinho 🛒 ou de uma sacola de compras 🛍️ e clique em 'Finalizar Compra'.\n\n
+5° Faça login ou cadastre-se:\n
+Entre com sua conta ou crie uma nova com seus dados.\n\n
+6° Confira o valor final:\n
+Veja se o frete está incluso e se o preço total está correto.\n\n
+7° Informe seus dados:\n
+Digite seu endereço e telefone para entrega.\n\n
+8° Escolha a forma de pagamento:\n
+Pode ser cartão, boleto ou Pix.\n\n
+9° Confirmação:\n
+Você receberá um aviso via E-mail, SMS ou Whatsapp.\n\n
+10° Acompanhe a entrega:\n
+Use o código de rastreio que foi enviado para acompanhar seu pedido."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/card_background">
+
+                <TextView
+                    android:id="@+id/tituloTopico3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="3. Formas de pagamento"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Pix (Rápido e Seguro)\n
+O que é: Pagamento instantâneo direto da sua conta.\n
+Como usar: Escolha “Pix” na hora da compra. Copie o código ou escaneie o QR Code no app do seu banco. Confira os dados e confirme.\n
+Segurança: Só você pode autorizar com senha ou digital. O nome da loja aparece antes de pagar.\n
+Dica: Só envie Pix para pessoas ou lojas que você conhece.\n\n
+• Boleto Bancário (Para quem prefere pagar depois)\n
+O que é: Um papel digital com código de barras.\n
+Como usar: Escolha “Boleto” na compra. Ele aparece na tela e também vai para o seu e-mail. Pague no app do banco, lotérica ou caixa eletrônico.\n
+Atenção: O pagamento pode levar até 3 dias úteis para ser confirmado.\n\n
+• Cartão de Crédito ou Débito (O “plástico”)\n
+Crédito: Você paga depois, na fatura do mês. Pode parcelar.\n
+Débito: O valor sai da conta na hora.\n
+Como usar: Escolha “Cartão” na compra. Digite os dados do cartão (número, nome, validade e os 3 números de segurança).\n\n
+⚠️ Atenção: Nunca informe a senha do cartão. Só o código de 3 dígitos (CVV) é necessário.\n\n
+Para digitar dados de cartão, prefira sites com “https://” e cadeado. Evite salvar dados em computadores públicos ou em lojas que você nunca ouviu falar.\n\n
+Esses cuidados ajudam você a pagar com menos preocupação e mais segurança."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:layout_marginHorizontal="4dp"
+                android:background="@drawable/card_background"
+                android:clipToOutline="true"
+                android:backgroundTint="#FFFFFF">
+
+                <TextView
+                    android:id="@+id/tituloTopico4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="4. Banco digital / Internet banking"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Hoje muitos bancos funcionam direto no celular, e isso pode dar mais liberdade se você souber usar com cuidado.\n\n
+• Um banco digital é aquele que você acessa pelo aplicativo, sem agência física (ou com poucas). É possível abrir conta, checar saldo, fazer extratos, transferências, pagar contas.\n\n
+• No aplicativo do banco tradicional ou digital: familiarize-se com “Saldo”, “Extrato”, “Transferência”, “Pagamento de contas”. É bom treinar com valores pequenos primeiro.\n\n
+• Salve o contato oficial de atendimento do banco (número ou chat) no seu celular para caso precise de ajuda.\n\n
+Com o banco no celular, você pode fazer tarefas bancárias sem sair de casa, mas com segurança."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:layout_marginHorizontal="4dp"
+                android:background="@drawable/card_background"
+                android:clipToOutline="true"
+                android:backgroundTint="#FFFFFF">
+
+                <TextView
+                    android:id="@+id/tituloTopico5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="5. Segurança em transações financeiras"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Usar bancos e fazer compras exige atenção especial, os golpistas adoram contas desprotegidas.\n\n
+• Ative a autenticação de dois fatores (2FA): além da senha, um código que chega por SMS ou gerador. Isso dificulta o acesso de quem só tem sua senha.\n\n
+• Nunca compartilhe sua senha, código de verificação ou PIN com ninguém, nem com “o banco” que ligar solicitando. O banco nunca pede isso por telefone.\n\n
+• Evite usar redes Wi-Fi públicas para fazer transferências ou compras, prefira a rede de casa ou dados móveis.\n\n
+• Se achar que caiu em golpe, contate imediatamente o banco para bloquear transações, altere sua senha e, se necessário, faça boletim de ocorrência.\n\n
+Essas são boas defesas para que o seu dinheiro fique protegido e você mantenha autonomia."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:layout_marginHorizontal="4dp"
+                android:background="@drawable/card_background"
+                android:clipToOutline="true"
+                android:backgroundTint="#FFFFFF">
+
+                <TextView
+                    android:id="@+id/tituloTopico6"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="6. Cuidados pós-compra"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico6"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Depois de comprar ou pagar algo, também é preciso acompanhar para não ter surpresas.\n\n
+• Verifique o rastreamento da entrega, o estado do produto ao chegar.\n\n
+• Conheça seus direitos do consumidor: devolução, troca, garantia. Guarde os comprovantes (nota fiscal, recibo, e-mail).\n\n
+• Cancele assinaturas automáticas de aplicativos ou serviços que você não usa, pode estar pagando sem perceber.\n\n
+Assim, você fecha o ciclo da compra com clareza e tranquilidade."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:elevation="4dp"
+                android:layout_marginBottom="16dp"
+                android:layout_marginHorizontal="4dp"
+                android:background="@drawable/card_background"
+                android:clipToOutline="true"
+                android:backgroundTint="#FFFFFF">
+
+                <TextView
+                    android:id="@+id/tituloTopico7"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="7. Outros serviços digitais úteis"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#005A9C"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/conteudoTopico7"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Além de compras e banco, o mundo digital oferece outros serviços práticos.\n\n
+• Aplicativos de delivery (comida, farmácia): baixe o aplicativo, faça cadastro, escolha um estabelecimento confiável, pague pelo aplicativo ou na entrega. Antes de confirmar, verifique o valor total e se o motorista/motoqueiro está no local certo.\n\n
+• Aplicativos de transporte (por exemplo Uber, 99): veja a foto e placa do veículo antes de entrar, compartilhe a rota com alguém de confiança.\n\n
+• QR Code: código semelhante ao código de barras, que se escaneia com a câmera do celular e leva você a links ou pagamentos. Verifique que o QR Code veio de fonte confiável antes de escanear. Jamais escaneie QR Codes de fontes desconhecidas, isso pode comprometer a sua segurança e das suas informações.\n\n
+Essas experiências reforçam que a tecnologia pode facilitar muito sua vida, se usada com calma."
+                    android:textSize="18sp"
+                    android:lineSpacingExtra="6dp"
+                    android:textColor="#444444"
+                    android:paddingTop="8dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <!-- Botão Voltar -->
+            <Button
+                android:id="@+id/btnVoltarInicio"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Voltar para Início"
+                android:textSize="18sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#005A9C"
+                android:layout_marginTop="16dp"
+                android:paddingHorizontal="24dp"
+                android:paddingVertical="8dp"
+                android:layout_gravity="center" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
